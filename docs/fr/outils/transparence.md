@@ -1,6 +1,6 @@
 # Transparence
 
-**Transparence** est la plateforme ESG de Convergence destinée aux **entreprises** et aux **organisations publiques**.
+**Transparence** est la plateforme ESG de Convergence destinée aux **entreprises** et aux **organismes publics**.
 
 ## Fonctionnalités
 
@@ -14,11 +14,11 @@
 | Acteur | Usage |
 |--------|-------|
 | Entreprises | Pilotage ESG, reporting, amélioration continue |
-| Organisations publiques | Transparence citoyenne, politiques durables |
+| Organismes publics | Transparence citoyenne, politiques durables |
 
 ## Accès
 
 La plateforme Transparence sera accessible via un site web dédié. Les informations de connexion seront communiquées aux partenaires lors du déploiement.
 
 !!! note "En cours de développement"
-    Transparence est en phase de conception. [Contactez-nous](nous-rejoindre.md) pour participer aux tests ou devenir partenaire pilote.
+    Transparence est en phase de conception. [Contactez-nous](../nous-contacter.md) pour participer aux tests ou devenir partenaire pilote.

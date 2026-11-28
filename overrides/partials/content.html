@@ -1,41 +1,40 @@
 {#-
-  Contenu de page avec logo Convergence en haut à gauche
+  Contenu de page : encart d'accueil (texte + logo) sur la page Présentation
 -#}
 {% include "partials/tags.html" %}
 {% include "partials/actions.html" %}
 {% if config.theme.logo and page == nav.homepage %}
+{% set is_en = config.theme.language == "en" %}
+<div class="convergence-hero">
+<div class="convergence-hero__text">
+  <p class="convergence-hero__eyebrow">{{ "Non-profit association" if is_en else "Association à but non lucratif" }}</p>
+  <h1 class="convergence-hero__title">{{ config.site_name }}</h1>
+  {% if is_en %}
+  <p class="convergence-hero__tagline">
+    Connecting sustainability experts with the real economy, and building transparent, explainable tools for the sustainable transition.
+  </p>
+  <div class="convergence-hero__actions">
+    <a href="#who-are-you" class="md-button md-button--primary">Who are you?</a>
+    <a href="nous-contacter/" class="md-button">Contact us</a>
+  </div>
+  {% else %}
+  <p class="convergence-hero__tagline">
+    Connecter les acteurs de la durabilité et de l'économie réelle, et créer des outils transparents et explicables pour la transition durable.
+  </p>
+  <div class="convergence-hero__actions">
+    <a href="#vous-etes" class="md-button md-button--primary">Vous êtes…</a>
+    <a href="nous-contacter/" class="md-button">Nous contacter</a>
+  </div>
+  {% endif %}
+</div>
 <a href="{{ nav.homepage.url | url }}" class="convergence-page-logo-link" title="{{ config.site_name }}">
   <img
-    src="{{ config.site_url }}assets/logo-convergence.png"
+    src="{{ base_url }}/assets/logo-convergence.png"
     alt="{{ config.site_name }}"
     class="convergence-page-logo"
     draggable="false"
   >
 </a>
-{% set is_en = config.theme.language == "en" %}
-<div class="convergence-hero">
-  <h1 class="convergence-hero__title">{{ config.site_name }}</h1>
-  {% if is_en %}
-  <p class="convergence-hero__tagline">
-    <strong>ESG analytics</strong> for companies, public organizations, and consumers.
-  </p>
-  <p class="convergence-hero__lead">
-    Working towards the convergence of society towards sustainable practices and collaboration between stakeholders.
-  </p>
-  <a href="nous-rejoindre/" class="md-button md-button--primary convergence-hero__cta">
-    Join us
-  </a>
-  {% else %}
-  <p class="convergence-hero__tagline">
-    <strong>Analytics ESG</strong> pour entreprises, organisations publiques et consommateurs.
-  </p>
-  <p class="convergence-hero__lead">
-    Convergence vers des pratiques durables et collaboration entre acteurs à toutes les échelles.
-  </p>
-  <a href="nous-rejoindre/" class="md-button md-button--primary convergence-hero__cta">
-    Nous rejoindre
-  </a>
-  {% endif %}
 </div>
 {% endif %}
 {% if "\u003ch1" not in page.content and page != nav.homepage %}
