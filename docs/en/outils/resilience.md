@@ -1,6 +1,6 @@
 # Resilience
 
-**Resilience** provides **ESG questionnaires and audits** for companies seeking to assess and strengthen their sustainable practices.
+**Resilience** provides **ESG questionnaires and audits** to assess and strengthen organizations' environmental and sustainability approach.
 
 ## Features
 
@@ -11,11 +11,15 @@
 
 ## Target audience
 
-Resilience primarily serves **companies** of all sizes, from SMEs to large corporations.
+| Stakeholder | Use case |
+|-------------|----------|
+| Companies | Assess their environmental approach, from SMEs to large corporations |
+| Public sector | Assess the environmental approach of public bodies |
+| Investors | Assess and showcase financial players' sustainability approach |
 
 ## Integration with Coherence
 
 Questionnaire and audit results feed the **Coherence** database, enabling aggregated analyses while respecting individual data confidentiality.
 
 !!! note "Under development"
-    The first questionnaires will be available soon. [Join us](nous-rejoindre.md) to be notified at launch.
+    The first questionnaires will be available soon. [Join us](../nous-contacter.md) to be notified at launch.

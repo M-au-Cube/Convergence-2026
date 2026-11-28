@@ -10,6 +10,12 @@ Coherence ensures **consistency** of ESG analyses through:
 - **Quality and traceability standards** for information
 - **APIs** enabling data exchange between stakeholders (respecting confidentiality rules)
 
+## Who is it for?
+
+- **Public sector** — inform public policies with structured, traceable data
+- **Investors** — analyze portfolios using reliable, explainable sustainability information
+- **Companies** — ground their analyses and better understand stakeholder expectations
+
 ## Data sources
 
 | Product | Data type |
@@ -28,4 +34,4 @@ Coherence ensures **consistency** of ESG analyses through:
     Coherence links stakeholders across scales: it helps companies understand consumer expectations, and consumers benefit from organizational transparency.
 
 !!! note "Under development"
-    The data schema and first APIs are being defined. [Contact us](nous-rejoindre.md) to contribute to the design.
+    The data schema and first APIs are being defined. [Contact us](../nous-contacter.md) to contribute to the design.

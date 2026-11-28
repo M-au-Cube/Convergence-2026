@@ -1,20 +1,82 @@
-**Convergence** est une association à but non lucratif qui produit des **analytics ESG** pour les entreprises, les organisations publiques et les consommateurs.
+---
+hide:
+  - navigation
+title: Présentation
+---
 
-Notre mission : œuvrer à la **convergence de la société** vers des pratiques durables et favoriser la **collaboration entre acteurs** à différentes échelles — du consommateur à l'organisation institutionnelle.
+**Convergence** est une association à but non lucratif qui rassemble acteurs publics, investisseurs, entreprises et consommateurs autour d'un même objectif : accélérer la transition durable. Nous concevons des **outils d'analyse ESG transparents et explicables**, et nous créons des passerelles entre celles et ceux qui pensent la durabilité et celles et ceux qui la mettent en œuvre au quotidien, pour que chacun puisse décider en connaissance de cause et agir ensemble, à toutes les échelles.
 
-## Notre approche
+## Nos objectifs
 
-Convergence s'appuie sur quatre produits complémentaires et une base de données centrale :
+<div class="cv-objectives" markdown>
 
-| Produit | Public cible | Objectif |
-|---------|--------------|----------|
-| **Transparence** | Entreprises & organisations publiques | Tableaux de bord ESG, rapports durables, suggestions de décisions |
-| **Resilience** | Entreprises | Questionnaires et audits ESG |
-| **Evidence** | Consommateurs | Évaluation ESG des produits |
-| **Cohérence** | Tous | Base de données structurant l'ensemble des données recueillies |
+<div class="cv-objective" markdown>
+<span class="cv-objective__num">1</span>
 
-!!! info "Collaboration transversale"
-    Chaque produit alimente **Cohérence**, notre socle de données commun, pour garantir la cohérence des analyses et permettre des synergies entre acteurs.
+**Connecter** les acteurs de la durabilité aux acteurs de l'économie réelle
+</div>
+
+<div class="cv-objective" markdown>
+<span class="cv-objective__num">2</span>
+
+**Créer des outils** pour la transition durable
+</div>
+
+<div class="cv-objective" markdown>
+<span class="cv-objective__num">3</span>
+
+**Être force d'initiative** pour améliorer la clarté du cadre et des objectifs de la transition durable
+</div>
+
+</div>
+
+## Vous êtes…
+
+Choisissez votre profil pour découvrir ce que Convergence peut vous apporter.
+
+<div class="cv-audience" markdown>
+  <a class="cv-audience__card" markdown href="acteur-public/">
+    <span class="cv-audience__icon" markdown="span">:material-bank-outline:</span>
+    <span class="cv-audience__title">Acteur public</span>
+    <span class="cv-audience__text">Collectivités, administrations et organismes publics</span>
+    <span class="cv-audience__more">Découvrir →</span>
+  </a>
+  <a class="cv-audience__card" markdown href="investisseur/">
+    <span class="cv-audience__icon" markdown="span">:material-chart-line:</span>
+    <span class="cv-audience__title">Investisseur</span>
+    <span class="cv-audience__text">Gestionnaires d'actifs, fonds et financeurs</span>
+    <span class="cv-audience__more">Découvrir →</span>
+  </a>
+  <a class="cv-audience__card" markdown href="entreprise/">
+    <span class="cv-audience__icon" markdown="span">:material-domain:</span>
+    <span class="cv-audience__title">Entreprise</span>
+    <span class="cv-audience__text">De la PME au grand groupe</span>
+    <span class="cv-audience__more">Découvrir →</span>
+  </a>
+  <a class="cv-audience__card" markdown href="consommateur/">
+    <span class="cv-audience__icon" markdown="span">:material-account-outline:</span>
+    <span class="cv-audience__title">Consommateur</span>
+    <span class="cv-audience__text">Pour des choix d'achat éclairés</span>
+    <span class="cv-audience__more">Découvrir →</span>
+  </a>
+</div>
+
+## Ils nous soutiennent
+
+Les entreprises et institutions qui accompagnent Convergence.
+
+<div class="cv-partners">
+  <div class="cv-partners__slot">Logo à venir</div>
+  <div class="cv-partners__slot">Logo à venir</div>
+  <div class="cv-partners__slot">Logo à venir</div>
+  <div class="cv-partners__slot">Logo à venir</div>
+  <div class="cv-partners__slot">Logo à venir</div>
+  <div class="cv-partners__slot">Logo à venir</div>
+  <div class="cv-partners__slot">Logo à venir</div>
+  <div class="cv-partners__slot">Logo à venir</div>
+</div>
+
+<p class="cv-muted">Vous souhaitez soutenir l'association ? <a href="nous-contacter/">Contactez-nous</a>.</p>
 
 ## Charte de l'association
 
@@ -28,7 +90,7 @@ La charte définit nos valeurs, notre gouvernance et nos engagements en matière
 
     Téléchargez la charte en français
 
-    [:octicons-download-24: Télécharger](../assets/pdf/charte-convergence-fr.pdf){ .md-button .md-button--primary }
+    [:octicons-download-24: Télécharger](../assets/pdf/charte-convergence-fr.pdf){ .md-button }
 
 -   :material-file-pdf-box:{ .lg .middle } __Charter (EN)__
 
@@ -36,13 +98,6 @@ La charte définit nos valeurs, notre gouvernance et nos engagements en matière
 
     Download the charter in English
 
-    [:octicons-download-24: Download](../assets/pdf/charte-convergence-en.pdf){ .md-button .md-button--primary }
+    [:octicons-download-24: Download](../assets/pdf/charte-convergence-en.pdf){ .md-button }
 
 </div>
-
-!!! tip "Remplacement des PDF"
-    Remplacez les fichiers `docs/assets/pdf/charte-convergence-fr.pdf` et `charte-convergence-en.pdf` par vos documents définitifs.
-
-## Nous contacter
-
-Vous souhaitez en savoir plus ou rejoindre l'association ? Rendez-vous sur la page [Nous rejoindre](nous-rejoindre.md).

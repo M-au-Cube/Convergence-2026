@@ -1,6 +1,6 @@
 # Transparency
 
-**Transparency** is Convergence's ESG platform for **companies** and **public organizations**.
+**Transparency** is Convergence's ESG platform for **companies** and **public bodies**.
 
 ## Features
 
@@ -14,11 +14,11 @@
 | Stakeholder | Use case |
 |-------------|----------|
 | Companies | ESG management, reporting, continuous improvement |
-| Public organizations | Citizen transparency, sustainable policies |
+| Public bodies | Citizen transparency, sustainable policies |
 
 ## Access
 
 The Transparency platform will be available through a dedicated website. Login information will be shared with partners at deployment.
 
 !!! note "Under development"
-    Transparency is in the design phase. [Contact us](nous-rejoindre.md) to participate in testing or become a pilot partner.
+    Transparency is in the design phase. [Contact us](../nous-contacter.md) to participate in testing or become a pilot partner.

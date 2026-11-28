@@ -29,10 +29,12 @@ theme:
         icon: material/brightness-4
         name: Passer en mode clair
   font:
-    text: Roboto
+    text: Inter
     code: Roboto Mono
   features:
     - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - navigation.instant
@@ -58,31 +60,43 @@ plugins:
           build: true
           site_name: Association Convergence ESG
           nav_translations:
-            L'Association: L'Association
-            Transparence: Transparence
-            Resilience: Resilience
-            Evidence: Evidence
-            Cohérence: Cohérence
-            Nous rejoindre: Nous rejoindre
+            Présentation: Présentation
+            Acteur public: Acteur public
+            Investisseur: Investisseur
+            Entreprise: Entreprise
+            Consommateur: Consommateur
+            Nos outils: Nos outils
+            Nos évènements: Nos évènements
+            Nous contacter: Nous contacter
         - locale: en
           name: English
           build: true
           site_name: Convergence ESG Association
           nav_translations:
-            L'Association: The Association
+            Présentation: About us
+            Acteur public: Public sector
+            Investisseur: Investors
+            Entreprise: Companies
+            Consommateur: Consumers
+            Nos outils: Our tools
             Transparence: Transparency
-            Resilience: Resilience
-            Evidence: Evidence
-            Cohérence: Coherence
-            Nous rejoindre: Join us
+            Nos évènements: Events
+            Nous contacter: Contact us
 
 nav:
-  - L'Association: index.md
-  - Transparence: transparence.md
-  - Resilience: resilience.md
-  - Evidence: evidence.md
-  - Cohérence: coherence.md
-  - Nous rejoindre: nous-rejoindre.md
+  - Présentation: index.md
+  - Acteur public: acteur-public.md
+  - Investisseur: investisseur.md
+  - Entreprise: entreprise.md
+  - Consommateur: consommateur.md
+  - Nos outils:
+      - outils/index.md
+      - Transparence: outils/transparence.md
+      - Resilience: outils/resilience.md
+      - Evidence: outils/evidence.md
+      - Coherence: outils/coherence.md
+  - Nos évènements: evenements.md
+  - Nous contacter: nous-contacter.md
 
 extra:
   contact_form_url: https://formspree.io/f/YOUR_FORM_ID
@@ -99,5 +113,8 @@ markdown_extensions:
   - attr_list
   - md_in_html
   - tables
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - toc:
       permalink: true

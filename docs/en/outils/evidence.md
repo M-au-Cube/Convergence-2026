@@ -13,6 +13,8 @@
 
 Evidence serves **consumers** who want to make informed purchasing decisions and contribute to a more sustainable economy.
 
+**Companies** can also **deploy Evidence for their customers**, giving them a clear ESG evaluation of their products and showcasing their commitments in a verifiable way.
+
 ## How it works
 
 1. **Search** for a product via the app or website
@@ -23,4 +25,4 @@ Evidence serves **consumers** who want to make informed purchasing decisions and
     Evidence relies on active consumer participation. Your contribution improves evaluation quality for everyone.
 
 !!! note "Under development"
-    The Evidence app and website are being designed. [Contact us](nous-rejoindre.md) to join the tester community.
+    The Evidence app and website are being designed. [Contact us](../nous-contacter.md) to join the tester community.
